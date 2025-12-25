@@ -1,10 +1,13 @@
 import { NavigationContainer } from "@react-navigation/native";
-import AppNavigator from "./src/navigation/AppNavigator";
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import SuperAdminNavigator from "./src/navigation/SuperAdminNavigator";
 
 export default function App() {
   return (
-    <NavigationContainer>
-      <AppNavigator />
-    </NavigationContainer>
+    <SafeAreaProvider>
+      <NavigationContainer>
+        <SuperAdminNavigator />
+      </NavigationContainer>
+    </SafeAreaProvider>
   );
 }
